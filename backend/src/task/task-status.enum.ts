@@ -1,0 +1,8 @@
+export enum TaskStatus {
+  TO_DO = 'TO_DO',
+  TASK_ASSIGNED = 'TASK_ASSIGNED',
+  TASK_REJECTED = 'TASK_REJECTED',
+  WORK_IN_PROGRESS = 'WORK_IN_PROGRESS',
+  QA = 'QA',
+  DONE = 'DONE',
+}
